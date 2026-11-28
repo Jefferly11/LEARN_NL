@@ -1,0 +1,19 @@
+{
+  "name": "Taalhuis — Kamus & Studio Bahasa Belanda",
+  "short_name": "Taalhuis NL",
+  "description": "Belajar 2.790+ kosakata, tata bahasa, dan pelafalan asli bahasa Belanda (Algemeen Nederlands) tanpa batas nyawa.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090f1d",
+  "theme_color": "#143278",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
